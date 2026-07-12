@@ -3765,7 +3765,7 @@ td:first-child{{color:#64748b;width:50%;}}
             st.download_button("🌐 HTML", html_content, file_name=f"rapport_{client_id}.html", mime="text/html", use_container_width=True)
         
         with col_exp4:
-            st.download_button("📄 PDF", pdf_bytes, file_name=f"rapport_{client_id}.pdf", mime="application/pdf", use_container_width=True)
+            st.info("📄 PDF via ReportLab", icon="ℹ️")
         
         st.success("✅ Rapport premium généré avec succès !")
 st.divider()
